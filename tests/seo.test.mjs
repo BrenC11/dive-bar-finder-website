@@ -380,5 +380,5 @@ test("Birmingham keeps official return planning and FAQ guidance in sync", async
   assert.ok(source.includes(city.faq[2][1]));
   assert.match(source, /href="https:\/\/www\.tfwm\.org\.uk\/plan-your-journey\/"/);
   assert.match(source, /"datePublished": "2026-09-02"/);
-  assert.match(source, /"dateModified": "2026-10-23"/);
+  assert.equal(JSON.parse(source.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])["@graph"].find((entry) => entry["@type"] === "Article").dateModified, city.modified);
 });

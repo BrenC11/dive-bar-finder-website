@@ -102,8 +102,12 @@ const seeds = [
 export const expansionCities = seeds.map((seed) => {
   const city = buildCity(seed);
   if (city.slug === "birmingham") {
-    city.modified = "2026-10-23";
-    city.displayModified = "23 October 2026";
+    city.modified = "2026-11-22";
+    city.displayModified = "22 November 2026";
+    city.intro = "In Digbeth, start with The Anchor if you want a pint and a cob, or check Nortons if you want a gig. For a rock or metal night, look at the bill before picking a bar. If you'd rather stay in the Jewellery Quarter, choose a pub there and keep your backup in walking distance.";
+    city.localExample = `<h2>A pint or a gig in Digbeth?</h2>
+        <p><a href="https://anchordigbeth.com/cobs-and-drinks/">The Anchor's menu</a> lists rotating cask ales and cobs, the local name for bread rolls. It's a starting point if food and a pint are the plan. The pub also puts on music, so check its listings if you'd prefer a quieter visit.</p>
+        <p><a href="https://nortonsdigbeth.com/">Nortons</a> has an Irish pub and a live venue called the Back Room. Check the programme for the artist, room and ticket details before you go. If a show isn't what you're after, use the app's map to save a second pub nearby.</p>`;
     city.transport = "Before choosing between Digbeth, Jewellery Quarter and Stirchley, check a return journey for your destination and the time you expect to leave. Transport for West Midlands brings together bus, train and tram journey planning, route timetables and disruption checks. Confirm the departure stop and any connection rather than assuming the service you arrived on will still be running.";
     city.transportUrl = "https://www.tfwm.org.uk/plan-your-journey/";
     city.transportLabel = "Check routes, timetables and disruptions with TfWM";
