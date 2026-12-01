@@ -144,8 +144,11 @@ export const expansionCities = seeds.map((seed) => {
         <p><a href="https://www.thisisathens.org/neighbourhoods/gazi-keramikos-guide">Athens' official Gazi and Keramikos guide</a> describes Technopolis, the former gasworks, as a cultural venue hosting events such as music festivals and exhibitions. It is an example of why an area search needs a second step: an event venue and a bar are different plans. Check the current programme and admission details for an event, or compare nearby bars if you want a drink without building the evening around a show.</p>`;
   }
   if (city.slug === "oslo") {
-    city.modified = "2026-10-12";
-    city.displayModified = "12 October 2026";
+    city.modified = "2026-12-01";
+    city.displayModified = "1 December 2026";
+    city.localExample = `<h2>A drink or a gig in Grünerløkka?</h2>
+        <p>At <a href="https://www.parkteatret.no/om-parkteateret">Parkteatret</a>, the bar sits in the old cinema foyer, with the concert room next door. Start with the bar if you want a drink and a bite to eat. The venue says it can get busy before a show, so check what's on if you'd prefer a quieter stop.</p>
+        <p>If you're going for the gig, open the <a href="https://www.parkteatret.no/program">Parkteatret programme</a> and look for <em>dørene åpner</em> (doors open) and <em>aldersgrense</em> (age limit). Check ticket availability there, then use the app's map to save a nearby option for before or after the show.</p>`;
     city.intro = "Start around Youngstorget for a central search, or compare bars in Grünerløkka farther east. Choose a small area, check the current programme and plan how you will get home before travelling.";
     city.transport = "Check your return journey before choosing a bar district. Ruter says its night buses run on Friday and Saturday nights, from the centre towards the districts. A weekend route is not a promise of a weekday service. Check the journey planner for your date, departure stop and destination, including any changes or connections.";
     city.transportUrl = "https://ruter.no/en/plan-journey/nattransport/night-bus";
