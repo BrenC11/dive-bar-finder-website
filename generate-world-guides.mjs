@@ -223,6 +223,7 @@ const cities = [
     fieldNotes: [["Category", "Brown café, music bar and coffeeshop mean different things."], ["Bikes", "Never stand in a cycle lane while checking the map."], ["Noise", "Residential canals amplify late-night sound."]],
     transport: "Plan the return journey before choosing a bar, especially if Amsterdam-Noord is on your route. Set the date and the time you expect to leave in GVB’s journey planner, then check the departure stop, connections and any disruptions. A route that works on the way out may be different later. If cycling, do not drink and ride.",
     transportUrl: "https://www.gvb.nl/en/travel-information/journey-planner", transportLabel: "Plan your return journey with GVB",
+    transportFallback: 'If the GVB planner does not load, try <a href="https://9292.nl/en/">the 9292 public transport planner</a>.',
     etiquette: "Keep groups compact, respect closing staff and neighbourhood quiet, and understand that a coffeeshop is not a conventional bar."
   },
   {
@@ -542,7 +543,7 @@ function page(city, index) {
         </div>
 
         <h2>Getting home changes the search</h2>
-        <p>${city.transport}${city.transportUrl ? ` <a href="${city.transportUrl}">${city.transportLabel} ↗</a>` : ""}</p>
+        <p>${city.transport}${city.transportUrl ? ` <a href="${city.transportUrl}">${city.transportLabel} ↗</a>` : ""}${city.transportFallback ? ` ${city.transportFallback}` : ""}</p>
         <p>A responsible route includes the return journey. Never drive after drinking, and use official transport information because schedules, closures and local conditions can change without notice.</p>
 
         <h2>Enter as a guest</h2>
