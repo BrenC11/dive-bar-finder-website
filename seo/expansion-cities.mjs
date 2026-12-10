@@ -156,8 +156,11 @@ export const expansionCities = seeds.map((seed) => {
     city.faq[2][1] = "Check Ruter's journey planner for your date, departure stop and destination. Its night buses run on Friday and Saturday nights, so do not assume the same service is available on a weekday. Verify any connections before leaving and never drive after drinking.";
   }
   if (city.slug === "vienna") {
-    city.modified = "2026-10-08";
-    city.displayModified = "8 October 2026";
+    city.modified = "2026-12-10";
+    city.displayModified = "10 December 2026";
+    city.localExample = `<h2>Read the listings before heading to the Gürtel</h2>
+        <p><a href="https://www.chelsea.co.at/info.php">Chelsea Musicplace</a> sits in the railway arches between Thaliastraße and Josefstädter Straße. It publishes separate listings for concerts, club nights and football. If a band is the reason you're going, start with <a href="https://www.chelsea.co.at/concerts.php">Chelsea's concert calendar</a> and check the bill and ticket details for your date.</p>
+        <p>If you'd rather have a drink and talk, check what else is on that evening. Use the app's map to save a second stop nearby, then check its own listings before you leave.</p>`;
     city.transport = "Before settling on Gürtel, Neubau or another district, check how you will get back. Wiener Linien lists Nightline routes and current timetables together, including changes to individual services. Check the service for your night and the stop nearest your chosen bar; do not assume a daytime tram or U-Bahn will still be running.";
     city.transportUrl = "https://tramwm.wienerlinien.at/web/guest/fahrplaene";
     city.transportLabel = "Check Wiener Linien night routes and timetables";
