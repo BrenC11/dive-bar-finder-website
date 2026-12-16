@@ -101,6 +101,15 @@ const seeds = [
 
 export const expansionCities = seeds.map((seed) => {
   const city = buildCity(seed);
+  if (city.slug === "warsaw") {
+    city.modified = "2026-12-16";
+    city.displayModified = "16 December 2026";
+    city.transport = "Check the trip back before choosing between Śródmieście and Praga. In Jakdojade, enter the bar and your destination, then set the date and time you expect to leave. If you're leaving after midnight, select the following date. Warsaw's tourism office identifies night buses by the letter N. Check the departure stop, direction and any change on the suggested route.";
+    city.transportUrl = "https://jakdojade.pl/warszawa/trasa";
+    city.transportLabel = "Plan your return with Jakdojade";
+    city.transport += ' <a href="https://go2warsaw.pl/en/getting-around-warsaw/">Read Warsaw’s public transport guide ↗</a>';
+    city.faq[2][1] = "Use a journey planner for your expected departure date and time. After midnight, select the following date. Look for night buses marked N and check the stop, direction and any connection before you leave. Never drive after drinking.";
+  }
   if (city.slug === "birmingham") {
     city.modified = "2026-11-22";
     city.displayModified = "22 November 2026";
