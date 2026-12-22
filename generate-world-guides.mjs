@@ -182,7 +182,7 @@ const cities = [
   {
     slug: "berlin", name: "Berlin", short: "Berlin", code: "BER", country: "DE", locale: "en", accent: "#d4e157",
     generated: false,
-    modified: "2026-11-09", displayModified: "9 November 2026",
+    modified: "2026-12-22", displayModified: "22 December 2026",
     tagline: "No last call. Still make a plan.",
     description: "A field guide to Berlin dive bars, Kneipen, punk rooms and neighbourhood nightlife across Kreuzberg, Neukölln and Friedrichshain.",
     intro: "Berlin’s lack of a universal closing time changes the psychology of a night out: there is less pressure to arrive early, but more reason to understand the room you are entering. The city’s Kneipen, music bars and club-adjacent spaces are distinct cultures, not interchangeable stops.",
@@ -195,13 +195,13 @@ const cities = [
       ["East", "Friedrichshain", "Rock, punk and club culture sit close together around RAW and residential streets. Know which experience you are actually choosing."],
       ["West", "Schöneberg & City West", "Historic queer nightlife and old-school pubs complicate the idea that every interesting Berlin night must happen in the east."]
     ],
-    fieldNotes: [["Cash", "Carry euros; card acceptance is not universal."], ["Smoking", "Rules and real-world smoke levels may differ from expectations."], ["Privacy", "A no-photo rule is a rule, not a suggestion."]],
+    fieldNotes: [["Cash", "Carry euros; card acceptance is not universal."], ["Smoking", "Check whether the main room allows smoking or has a separate smoking area."], ["Privacy", "A no-photo rule is a rule, not a suggestion."]],
     transport: "Weekend all-night services help, but weekday gaps and replacement transport still matter. Check BVG before moving across the city.",
     etiquette: "Keep your phone away where requested, have cash, greet with a simple hallo and do not treat local regulars as evidence for your authenticity hunt.",
     faq: [
       ["What should I search for besides dive bar in Berlin?", "Try Kneipe, Eckkneipe, Rockkneipe, Musikbar and the name of the Kiez. These local terms separate neighbourhood pubs and music rooms from clubs and themed tourist bars."],
       ["Do Berlin dive bars take cards?", "Some do, but cash only service remains common enough that carrying euros is sensible. Check recent venue information and ask before ordering if the payment policy is unclear."],
-      ["Can people smoke inside Berlin bars?", "Smoking conditions vary by venue, room size and local rules. Recent reviews and official venue information are the safest way to check, especially if smoke affects your health or comfort."],
+      ["Can people smoke inside Berlin bars?", "Indoor smoking is generally prohibited in Berlin bars, but exceptions include qualifying small smoking pubs and separate smoking rooms. Look for Rauchergaststätte (smoking pub) or Raucherraum (smoking room). Ask the venue about the main room before visiting if smoke is a concern."],
       ["Which Berlin areas are useful for a Kneipe or punk bar search?", "Kreuzberg, Neukölln and Friedrichshain offer dense alternative nightlife, while Schöneberg and City West add historic queer venues and older neighbourhood pubs. Search at Kiez level because the atmosphere changes quickly between nearby streets."]
     ]
   },
